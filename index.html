@@ -4,25 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hito Website</title>
+    <link rel="stylesheet" href="./style.css"/>
 </head>
 <body>
-    <h1>Hito's Portfolio</h1>
-    <h2>I Am A Website Developer</h2>
-    <h3>
-        <a href="./AboutMe.html">About Hito</a><br />
-        <a href="./ContactMe.html">Contact Hito</a><br />
-        <a href="./CapstoneProject/index.html">My Resume</a> <br />
-        <a href="./CapstoneProject/MyHobbies.html">My Hobbies</a>
-    </h3>
+    <h1 id="webcontent">Hito's Portfolio</h1>
+    <h2 id="intro">I Am A Website Developer</h2>
+    <div class="menu"><a id="aboutme" href="./AboutMe.html">About Hito</a></div>
+    <div class="menu"><a id="contactme" href="./ContactMe.html">Contact Hito</a></div>
+    <div class="menu"><a id="resume" href="./CapstoneProject/index.html">My Resume</a></div>
+    <div class="menu"><a id="hobby" href="./CapstoneProject/MyHobbies.html">My Hobbies</a></div>
     <hr />
-    <h3>
-        <a href="./trangthanhphan/MovieRanking.html">Movie Ranking Of Hito</a>
-    </h3>
-    <img src="./image/MovieRankingPicture.png" alt="a picture about Hito's Movie ranking" height="250px"/>
+    
+    <div class="moviepic">
+        <div class="moviecontent">
+            <h3>
+                <a id="movie" href="./trangthanhphan/MovieRanking.html">Movie Ranking Of Hito</a>
+            </h3>
+        </div>
+        <img id="moviepicture" src="./image/MovieRankingPicture.png" alt="a picture about Hito's Movie ranking" />
+    </div>
     <hr />
-    <h3>
-        <a href="./trangthanhphan/BirthdayProject.html">Pugy'S BirthDay Project</a>
-    </h3>
-    <a href="./trangthanhphan/iuiuPugy.html"><img src="./image/PugyBDPicture.png" alt="birthday project information picture" height="250px"/></a>
+    <div class="Pugycontent">
+        <div class="Pugybd">
+            <h3>
+                <a id="Pugybd" href="./trangthanhphan/BirthdayProject.html">Pugy'S BirthDay Project</a>
+            </h3>
+        </div>
+        <a href="./trangthanhphan/iuiuPugy.html"><img id="Pugypic" src="./image/PugyBDPicture.png" alt="birthday project information picture" height="250px"/></a>
+    </div>
+    
+    
 </body>
 </html>
