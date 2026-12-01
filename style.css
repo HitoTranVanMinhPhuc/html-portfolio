@@ -1,9 +1,14 @@
+/*
+chữ xanh:  #007599
+viền Hồng: #F3A2BE
+background trắng: #F0F9F8
+*/
 html{
-    background-color: rgb(64, 4, 4);
-    border: 5px dashed rgb(229, 255, 0);
+    background-color: #F0F9F8;
+    border: 10px dashed #F3A2BE;
 }
 #webcontent{
-    color: beige;
+    color: #007599;
     font-weight: 600;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     text-align: center;
@@ -11,7 +16,7 @@ html{
 }
 #intro{
     text-align: center;
-    color: beige;
+    color: #007599;
     font-size: 16pt;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
@@ -22,16 +27,16 @@ html{
 }
 
 #aboutme{
-    color: rgb(247, 255, 87);  
+    color: #007599;  
 }
 #contactme{
-    color: rgb(247, 255, 87);
+    color: #007599;
 }
 #resume{
-    color: rgb(247, 255, 87);
+    color: #007599;
 }
 #hobby{
-    color: rgb(247, 255, 87);
+    color: #007599;
 }
 .moviecontent{
     margin-left: 100px;
@@ -39,13 +44,13 @@ html{
 }
 #movie{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: beige;
+    color: #007599;
 }
 .moviepic{
     margin-left: 5%;
 }
 #moviepicture{
-    border: 10px solid rgb(2, 2, 29);
+    border: 10px solid #F3A2BE;
     width: 500px;
     height: 300px;
 }
@@ -53,7 +58,7 @@ html{
     margin-left: 65%;
 }
 #Pugypic{
-    border: 7px solid rgb(252, 51, 51);
+    border: 7px solid #F3A2BE;
     height: 300px;
     width: 350px;
 }
@@ -63,18 +68,18 @@ html{
 }
 #Pugybd{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: beige;
+    color: #007599;
 }
 
 
 
 /* about me*/
 #Aboutme{
-    background-color: rgb(6, 6, 40);
-    border: 0px solid black;
+    background-color: #F0F9F8;
+    border: 0px solid #F3A2BE;
 }
 #webabout{
-    color: rgb(248, 237, 31);
+    color: #007599;
     font-weight: 600;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     text-align: center;
@@ -84,12 +89,12 @@ html{
 .content2{
     margin-left: 30%;
     margin-right: 30%;
-    border: 10px solid beige;
+    border: 10px solid #F3A2BE;
     padding-left: 120px;
-    background-color: rgb(60, 5, 5);
+    background-color: #007599;
 }
 #info{
-    color: beige;
+    color: #F0F9F8;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
 }
 
@@ -97,16 +102,16 @@ html{
 
 /* contact me*/
 #Contactme{
-    border: 0px solid black;
-    background-color: rgb(2, 71, 59);
+    border: 0px solid #F3A2BE;
+    background-color: #F0F9F8;
 }
 #webcontact{
-    color: rgb(244, 99, 9);
+    color: #007599;
     text-align: center;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 #hello{
-    color: white;
+    color: #007599;
     font-family: cursive;
     font-size: 14pt;
     text-align: center;
@@ -116,26 +121,56 @@ html{
     margin-bottom: 50px;
     margin-left: 30%;
     margin-right: 30%;
-    border: 10px solid rgb(255, 111, 0);
+    border: 10px solid #F3A2BE;
     padding-left: 120px;
-    background-color: rgb(46, 41, 41);
+    background-color: #007599;
 }
 #infor{
-    color: beige;
+    color: #F0F9F8;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
 }
 .mxh{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 300;
-    color: chartreuse;
+    color: #007599;
 }
+
+
+
+/* Hito hobby website*/
+#Hobby{
+    border: 0px solid #F3A2BE;
+    background-color: #F0F9F8;
+}
+#webhobby{
+    color: #007599;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box{
+    border: 5px solid #F3A2BE;
+    margin-left: 35%;
+    margin-right: 35%;
+    background-color: #007599;
+    padding: 0px;
+}
+.list{
+    text-align: left;
+    font-size: 16pt;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#hobbylist{
+    color:#F0F9F8;
+}
+
+
 
 
 
 /*Movie webpage*/
 #Movie3{
-    background-color: rgb(1, 33, 3);
-    border: 0px solid yellow;
+    background-color: #F0F9F8;
+    border: 10px solid #F3A2BE;
 }
 .movietd{
     text-align: center;
@@ -143,10 +178,10 @@ html{
 #movietieude{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
     font-size: 30pt;
-    color: rgb(255, 255, 26);
+    color: #007599;
 }
 #top3movie{
-    color: beige;
+    color: #007599;
     font-family: cursive;
     font-size: 20pt;
 }
@@ -156,34 +191,34 @@ html{
 .mobox1{
     margin-left: 100px;
     margin-right: 50%;
-    border: 10px solid rgb(241, 242, 255);
+    border: 10px solid #007599;
     padding-left: 20px;
     padding-right: 20px;
-    background-color: rgb(52, 3, 3);
+    background-color: #F3A2BE;
 }
 .mobox2{
     margin-left: 50%;
     margin-right: 100px;
-    border: 10px solid rgb(241, 242, 255);
+    border: 10px solid #007599;
     padding-left: 20px;
     padding-right: 20px;
-    background-color: rgb(55, 4, 65);
+    background-color: #F3A2BE;
 }
 .mobox3{
     margin-left: 100px;
     margin-right: 50%;
-    border: 10px solid rgb(241, 242, 255);
+    border: 10px solid #007599;
     padding-left: 20px;
     padding-right: 20px;
-    background-color: rgb(6, 4, 37);
+    background-color:#F3A2BE;
 }
 .tuaphim{
-    color: rgb(255, 255, 255);
+    color: #007599;
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
 }
 .noidung{
-    color: beige;
+    color: #007599;
     font-family: cursive;
 }
 
@@ -194,20 +229,20 @@ html{
     margin-left: 75%;
     margin-right: 10%;
     margin-bottom: 5px;
-    border: 2px solid beige;
-    background-color: rgb(64, 4, 4);
+    border: 2px solid #F3A2BE;
+    background-color: #F0F9F8;
     text-align: center;
 }
 .returnresume{
     margin-left: 75%;
     margin-right: 10%;
     margin-bottom: 5px;
-    border: 2px solid beige;
-    background-color: rgb(201, 134, 33);
+    border: 2px solid #F3A2BE;
+    background-color: #F0F9F8;
     text-align: center;
 }
 #return{
-    color: rgb(255, 253, 253);
+    color: #007599;
     font-size: 15pt;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
@@ -215,22 +250,22 @@ html{
 
 /* Birthday webpage*/
 #birthday{
-    border: 0px;
-    background-color: rgb(250, 202, 238);
+    border: 10px solid #F3A2BE;
+    background-color: #F0F9F8;
 }
 #hpbdcontent{
     text-align: center;
     font-family: cursive;
     font-size: 35pt;
     font-weight: 700;
-    color: rgb(5, 52, 69);
+    color: #007599;
 }
 #hpbddate{
     text-align: center;
     font-family: cursive;
     font-size: 20pt;
     font-weight: 700;
-    color: rgb(5, 52, 69);
+    color: #007599;
 }
 #hpbdpic{
     margin-left: 35%;
@@ -238,18 +273,18 @@ html{
     
 }
 #pictureSN{
-    border: 7px dashed rgb(84, 13, 12);
+    border: 7px dashed #F3A2BE;
 }
 .WTB{
     margin-left: 150px;
 }
 .wtb{
-    color: rgb(6, 105, 6);
+    color: #007599;
     font-size: 15pt;
     font-family: cursive;
 }
 .linkmap{
-    color: rgb(150, 4, 55);
+    color: #007599;
     font-size: 15pt;
     font-family: cursive;
 }
